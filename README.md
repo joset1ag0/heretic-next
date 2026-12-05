@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="128" alt="Heretic Next logo" src="assets/heretic-next-logo-v3.png" />
+<img width="128" alt="Heretic Next logo" src="assets/heretic-next-logo-v4.png" />
 
 # Heretic Next
 
