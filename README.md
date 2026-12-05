@@ -8,6 +8,15 @@ named no successor and left the future of the project to the community. Heretic 
 picks up the code exactly where he left it. It is not affiliated with, nor endorsed by,
 the original author.
 
+> *"À medida que a IA continua a se disseminar em suas vidas, vocês perceberão que
+> controlar os modelos que utilizam se transforma gradualmente de uma questão de
+> liberdade de expressão em uma questão de liberdade de pensamento. A IA será a lente
+> através da qual vocês enxergam o mundo, e não apenas uma ferramenta para realizar
+> tarefas. A luta pela capacidade de moldar essa lente é nada menos que a luta pela
+> humanidade que existe em vocês."*
+>
+> — **Philipp Emanuel Weidmann**, criador do Heretic
+
 
 ## The farewell
 
