@@ -9,8 +9,13 @@
 **Remove censorship**, suppress slop, reduce sycophancy, and more.<br>
 All in an afternoon, on your gaming PC.
 
-*Heretic Next community channels are being set up and will be announced here.*<br>
-*Os canais da comunidade do Heretic Next estão sendo criados e serão divulgados aqui.*
+![Discord](https://img.shields.io/badge/Discord-black?logo=discord&logoColor=white&style=for-the-badge)&nbsp;&nbsp;&nbsp;&nbsp;
+![Matrix](https://img.shields.io/badge/Matrix-black?logo=matrix&style=for-the-badge)&nbsp;&nbsp;&nbsp;
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&style=for-the-badge)&nbsp;&nbsp;&nbsp;
+![Codeberg](https://img.shields.io/badge/Codeberg-black?logo=codeberg&style=for-the-badge)
+
+*Heretic Next community channels are being set up. Links coming soon.*<br>
+*Os canais da comunidade do Heretic Next estão sendo criados. Links em breve.*
 
 </div>
 
