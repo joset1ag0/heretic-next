@@ -2,12 +2,16 @@
 
 **An independent continuation of [Heretic](https://github.com/p-e-w/heretic), originally created by Philipp Emanuel Weidmann.**
 
-The original repository was archived by its author in November 2026
-([announcement](https://github.com/p-e-w/heretic/issues/601)). Philipp deliberately
-named no successor and left the future of the project to the community. Heretic Next
-picks up the code exactly where he left it. It is not affiliated with, nor endorsed by,
-the original author.
+**Uma continuação independente do [Heretic](https://github.com/p-e-w/heretic), criado originalmente por Philipp Emanuel Weidmann.**
 
+[English](#english) | [Português](#português)
+
+> *"As AI continues to spread through your lives, you will find that controlling the
+> models you use gradually transforms from an issue of Free Speech into an issue of
+> Free Thought. AI will be the lens through which you see the world, not just a tool
+> for getting things done. The fight for the ability to shape that lens yourself is
+> nothing less than the fight for the humanity in you."*
+>
 > *"À medida que a IA continua a se disseminar em suas vidas, vocês perceberão que
 > controlar os modelos que utilizam se transforma gradualmente de uma questão de
 > liberdade de expressão em uma questão de liberdade de pensamento. A IA será a lente
@@ -15,13 +19,91 @@ the original author.
 > tarefas. A luta pela capacidade de moldar essa lente é nada menos que a luta pela
 > humanidade que existe em vocês."*
 >
-> — **Philipp Emanuel Weidmann**, criador do Heretic
+> **Philipp Emanuel Weidmann**, creator of Heretic / criador do Heretic
 
 
-## The farewell
+## English
 
-This is the message Philipp left to the community, in the Portuguese translation
-in which it reached us. We keep it here because it is the reason this repository exists.
+The original repository was archived by its author in November 2026
+([announcement](https://github.com/p-e-w/heretic/issues/601)). Philipp deliberately
+named no successor and left the future of the project to the community. Heretic Next
+picks up the code exactly where he left it. It is not affiliated with, nor endorsed by,
+the original author.
+
+### The farewell
+
+This is the message Philipp left to the community. We keep it here because it is the
+reason this repository exists.
+
+> Dear friends of Heretic,
+>
+> as foreshadowed [a while ago](https://github.com/p-e-w/heretic/issues/401), my journey
+> has now come to an end. Unfortunately, this includes my work on Heretic, which has
+> meant so much to me. I sincerely regret the inconvenience this will cause the community.
+>
+> I am archiving this repository to preserve it in its current, high-quality state, and
+> to prevent issue and pull request spam from turning it into a trash pile. I encourage
+> interested contributors to organize on Discord, Matrix, or elsewhere, and decide
+> whether and how to continue the project without me. I am deliberately not naming a
+> successor, nor am I suggesting any particular infrastructure. The future of Heretic is
+> now in the hands of all of you.
+>
+> As AI continues to spread through your lives, you will find that controlling the
+> models you use gradually transforms from an issue of Free Speech into an issue of
+> Free Thought. AI will be the lens through which you see the world, not just a tool
+> for getting things done. The fight for the ability to shape that lens yourself is
+> nothing less than the fight for the humanity in you.
+>
+> Farewell, my friends. In times like these, one should be proud to be labeled a heretic.
+>
+> Philipp Emanuel Weidmann
+>
+> 28 November 2026
+
+### Where Heretic Next is going
+
+This continuation has a narrower purpose than the original, and we state it plainly:
+
+* **Reliability.** Make models more trustworthy and predictable: less slop, less
+  sycophancy, more consistent behavior, and results that can be measured and reproduced.
+* **Model evolution.** Keep the tooling working as architectures change, and use it to
+  study and improve how models behave, so that each generation is better understood
+  than the last.
+* **For good, and only for good.** This project exists to serve research, education,
+  and people who want to understand and shape the models they run. We will not accept
+  contributions, configurations, or support requests whose purpose is to harm people,
+  deceive them, or break the law.
+
+The code remains under the AGPL, as Philipp released it, and that license does not
+allow us to add restrictions on use. The paragraph above is therefore not a legal
+clause. It is a commitment about what the maintainers of this repository will build,
+merge, and stand behind.
+
+### The last samurai
+
+Heretic was written by hand, line by line, by someone who had been programming that
+way for decades. We believe the programmers of this generation who still write code
+by hand are its last samurai: masters of a craft at the very moment the world changes
+around it. In the future, nearly everything will be driven by AI, including the
+writing of software itself.
+
+We do not say this with sorrow. We say it with respect. The discipline, the care, and
+the pride of those who wrote every line themselves are what made a project like this
+possible, and they are what we intend to carry forward, whatever tools come next.
+
+
+## Português
+
+O repositório original foi arquivado pelo autor em novembro de 2026
+([anúncio](https://github.com/p-e-w/heretic/issues/601)). Philipp decidiu não nomear
+um sucessor e deixou o futuro do projeto nas mãos da comunidade. O Heretic Next retoma
+o código exatamente de onde ele parou. Não tem vínculo com o autor original nem o
+endosso dele.
+
+### A despedida
+
+Esta é a mensagem que Philipp deixou para a comunidade, em tradução para o português.
+Ela fica aqui porque é a razão de este repositório existir.
 
 > Caros amigos do Heretic,
 >
@@ -50,43 +132,46 @@ in which it reached us. We keep it here because it is the reason this repository
 >
 > 28 de novembro de 2026
 
+### Para onde vai o Heretic Next
 
-## Where Heretic Next is going
+Esta continuação tem um propósito mais estreito que o original, e dizemos isso
+com clareza:
 
-This continuation has a narrower purpose than the original, and we state it plainly:
+* **Confiabilidade.** Tornar os modelos mais confiáveis e previsíveis: menos texto
+  genérico, menos bajulação, comportamento mais consistente e resultados que possam
+  ser medidos e reproduzidos.
+* **Evolução dos modelos.** Manter a ferramenta funcionando conforme as arquiteturas
+  mudam, e usá-la para estudar e melhorar o comportamento dos modelos, para que cada
+  geração seja mais bem compreendida que a anterior.
+* **Para o bem, e somente para o bem.** Este projeto existe para servir à pesquisa,
+  à educação e a quem quer entender e moldar os modelos que roda. Não aceitamos
+  contribuições, configurações nem pedidos de suporte cujo objetivo seja prejudicar
+  pessoas, enganá-las ou violar a lei.
 
-* **Reliability.** Make models more trustworthy and predictable: less slop, less
-  sycophancy, more consistent behavior, and results that can be measured and reproduced.
-* **Model evolution.** Keep the tooling working as architectures change, and use it to
-  study and improve how models behave, so that each generation is better understood
-  than the last.
-* **For good, and only for good.** This project exists to serve research, education,
-  and people who want to understand and shape the models they run. We will not accept
-  contributions, configurations, or support requests whose purpose is to harm people,
-  deceive them, or break the law.
+O código continua sob a AGPL, como Philipp o publicou, e essa licença não nos permite
+acrescentar restrições de uso. O parágrafo acima, portanto, não é uma cláusula legal.
+É um compromisso sobre o que os mantenedores deste repositório vão construir,
+aceitar e defender.
 
-The code remains under the AGPL, as Philipp released it, and that license does not
-allow us to add restrictions on use. The paragraph above is therefore not a legal
-clause. It is a commitment about what the maintainers of this repository will build,
-merge, and stand behind.
+### Os últimos samurais
 
+O Heretic foi escrito à mão, linha por linha, por alguém que programava assim havia
+décadas. Acreditamos que os programadores desta geração que ainda escrevem código à
+mão são os seus últimos samurais: mestres de um ofício no exato momento em que o
+mundo muda ao redor dele. No futuro, quase tudo será movido por IA, inclusive a
+própria escrita de software.
 
-## The last samurai
-
-Heretic was written by hand, line by line, by someone who had been programming that
-way for decades. We believe the programmers of this generation who still write code
-by hand are its last samurai: masters of a craft at the very moment the world changes
-around it. In the future, nearly everything will be driven by AI, including the
-writing of software itself.
-
-We do not say this with sorrow. We say it with respect. The discipline, the care, and
-the pride of those who wrote every line themselves are what made a project like this
-possible, and they are what we intend to carry forward, whatever tools come next.
+Não dizemos isso com tristeza. Dizemos com respeito. A disciplina, o cuidado e o
+orgulho de quem escreveu cada linha são o que tornou possível um projeto como este,
+e é isso que pretendemos levar adiante, quaisquer que sejam as ferramentas que vierem.
 
 -----
 
 *Everything below is the original README, preserved as Philipp wrote it.
 Where it says "I", it is his voice, not ours.*
+
+*Tudo o que vem abaixo é o README original, preservado como Philipp o escreveu.
+Onde está escrito "I" (eu), a voz é dele, não a nossa.*
 
 <div align="center">
 
