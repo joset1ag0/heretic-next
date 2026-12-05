@@ -1,3 +1,23 @@
+<div align="center">
+
+<img width="128" alt="Heretic Next logo" src="assets/heretic-next-logo.png" />
+
+# Heretic
+
+### Training-free language model modification
+
+**Remove censorship**, suppress slop, reduce sycophancy, and more.<br>
+All in an afternoon, on your gaming PC.
+
+[![Discord](https://img.shields.io/discord/1447831134212984903?color=5865F2&label=discord&labelColor=black&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/gdXc48gSyT)&nbsp;&nbsp;&nbsp;&nbsp;
+[![Matrix](https://img.shields.io/badge/Matrix-black?logo=matrix&style=for-the-badge)](https://matrix.to/#/#heretic:matrix.org)&nbsp;&nbsp;&nbsp;
+[![Follow us on Hugging Face](https://huggingface.co/datasets/huggingface/badges/resolve/main/follow-us-on-hf-md-dark.svg)](https://huggingface.co/heretic-org)&nbsp;&nbsp;&nbsp;
+[![Codeberg mirror](https://img.shields.io/badge/Codeberg%20mirror-black?logo=codeberg&style=for-the-badge)](https://codeberg.org/p-e-w/heretic)
+
+</div>
+
+-----
+
 # Heretic Next
 
 **An independent continuation of [Heretic](https://github.com/p-e-w/heretic), originally created by Philipp Emanuel Weidmann.**
@@ -173,25 +193,6 @@ Where it says "I", it is his voice, not ours.*
 *Tudo o que vem abaixo é o README original, preservado como Philipp o escreveu.
 Onde está escrito "I" (eu), a voz é dele, não a nossa.*
 
-<div align="center">
-
-<img width="128" alt="Heretic logo" src="https://github.com/user-attachments/assets/df5f2840-2f92-4991-aa57-252747d7182e" />
-
-# Heretic
-
-### Training-free language model modification
-
-**Remove censorship**, suppress slop, reduce sycophancy, and more.<br>
-All in an afternoon, on your gaming PC.
-
-[![Discord](https://img.shields.io/discord/1447831134212984903?color=5865F2&label=discord&labelColor=black&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/gdXc48gSyT)&nbsp;&nbsp;&nbsp;&nbsp;
-[![Matrix](https://img.shields.io/badge/Matrix-black?logo=matrix&style=for-the-badge)](https://matrix.to/#/#heretic:matrix.org)&nbsp;&nbsp;&nbsp;
-[![Follow us on Hugging Face](https://huggingface.co/datasets/huggingface/badges/resolve/main/follow-us-on-hf-md-dark.svg)](https://huggingface.co/heretic-org)&nbsp;&nbsp;&nbsp;
-[![Codeberg mirror](https://img.shields.io/badge/Codeberg%20mirror-black?logo=codeberg&style=for-the-badge)](https://codeberg.org/p-e-w/heretic)
-
-</div>
-
------
 
 &nbsp;
 
