@@ -2,7 +2,7 @@
 
 <img width="128" alt="Heretic Next logo" src="assets/heretic-next-logo-v2.png" />
 
-# Heretic
+# Heretic Next
 
 ### Training-free language model modification
 
@@ -20,8 +20,6 @@ All in an afternoon, on your gaming PC.
 </div>
 
 -----
-
-# Heretic Next
 
 **An independent continuation of [Heretic](https://github.com/p-e-w/heretic), originally created by Philipp Emanuel Weidmann.**
 
